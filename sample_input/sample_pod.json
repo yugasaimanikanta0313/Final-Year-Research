@@ -1,0 +1,13 @@
+{
+  "cpu_request": 300,
+  "memory_request": 512,
+  "network_bandwidth_usage": 220,
+  "cpu_usage": 230,
+  "memory_usage": 1010,
+  "cpu_limit": 500,
+  "memory_limit": 1024,
+  "disk_read_iops": 250,  
+  "disk_write_iops": 190,
+  "disk_read_bytes": 512000,
+  "disk_write_bytes": 409600
+}

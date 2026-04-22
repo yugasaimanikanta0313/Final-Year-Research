@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: gpu-app
+  labels:
+    app: gpu-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: gpu-app
+  template:
+    metadata:
+      labels:
+        app: gpu-app
+    spec:
+      containers:
+      - name: gpu-container
+        image: mygpuimage:latest
+        resources:
+          limits:
+            nvidia.com/gpu: 1
+      nodeSelector:
+        accelerator: nvidia

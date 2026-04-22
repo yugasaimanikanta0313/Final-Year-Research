@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: telemetry-config
+data:
+  PROMETHEUS_URL: "http://prometheus-server/api/v1/query"
+  QUERY: "sum(rate(container_cpu_usage_seconds_total[1m])) by (pod)"

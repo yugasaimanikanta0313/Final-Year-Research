@@ -1,0 +1,40 @@
+# Ignore virtual environments
+.venv/
+venv/
+env/
+
+# Ignore IDE config
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+
+# Keep dataset for demo service
+# dataset/
+
+# Ignore local logs or temp files
+*.log
+*.tmp
+*.bak
+
+# Ignore test files
+test_*.py
+*_test.py
+simple_main.py
+classification_main.py
+test_training.py
+test_service.py
+
+# Ignore documentation
+*.md
+EXECUTION_SUMMARY.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git files
+.git/
+.gitignore

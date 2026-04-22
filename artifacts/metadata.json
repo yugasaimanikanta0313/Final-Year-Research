@@ -1,0 +1,36 @@
+{
+  "feature_cols": [
+    "cpu_request",
+    "memory_request",
+    "network_bandwidth_usage",
+    "cpu_usage",
+    "memory_usage",
+    "cpu_limit",
+    "memory_limit",
+    "disk_read_iops",
+    "disk_write_iops",
+    "disk_read_bytes",
+    "disk_write_bytes"
+  ],
+  "sequence_length": 10,
+  "forecast_horizon": 5,
+  "df_columns": [
+    "cpu_request",
+    "cpu_limit",
+    "memory_request",
+    "memory_limit",
+    "cpu_usage",
+    "memory_usage",
+    "restart_count",
+    "uptime_seconds",
+    "network_bandwidth_usage",
+    "cpu_overprovisioned",
+    "mem_overprovisioned",
+    "cpu_underprovisioned",
+    "mem_underprovisioned",
+    "disk_read_iops",
+    "disk_write_iops",
+    "disk_read_bytes",
+    "disk_write_bytes"
+  ]
+}
